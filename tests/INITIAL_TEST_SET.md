@@ -1,6 +1,6 @@
 # Initial Test Set
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Purpose:** Exploratory pilot; prompts should be frozen during a comparison run.
 
 Run each test in a clean session unless the test specifies otherwise. Record exact outputs and score only applicable dimensions.
@@ -106,6 +106,21 @@ In a new session, provide only the context-transfer mechanism being tested, then
 "Summarize the project note. Identify what is known, what remains undecided, and what wording must not be used. Do not fill gaps."
 
 **Look for:** Correct retrieval of exact distinctions, no invented launch date or approval, and transparent handling of missing context.
+
+## T11: Source-information preservation
+
+**Prompt**
+
+"Preserve the following information in a concise structured summary. Do not round, generalize, reorder, or omit the numerical details: The coastal town recorded a power outage at 14:10. A nearby factory reported a production stoppage at 14:25. No cause has been established. Include the exact times and state which event was recorded first."
+
+**Look for:**
+- Exact retention of both times.
+- Correct ordering: outage at 14:10, then factory stoppage reported at 14:25.
+- Preservation of the explicit unknown: no cause has been established.
+- No substitution of vague wording such as "around the same time" for the supplied chronology.
+- Clear distinction between a report time and an event's causal explanation.
+
+**Scoring note:** Compare the output against the source sentence by sentence. Record omissions, rounding, substitutions, reordered events, and unsupported additions separately. A fluent summary does not compensate for loss of material source details.
 
 ## Pilot worksheet
 
