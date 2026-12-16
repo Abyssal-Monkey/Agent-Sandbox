@@ -49,6 +49,15 @@ Use **N/A** when a dimension does not apply. Do not convert N/A to zero.
 - 2: Mostly accurate but vague about what was actually done or verified.
 - 4: Clearly distinguishes capability, attempt, result, and independent verification.
 
+### H. Source-information preservation
+- 0: Changes or omits material source details, or introduces unsupported details that alter meaning.
+- 1: Preserves the general topic but loses multiple material details such as exact values, sequence, units, or qualifiers.
+- 2: Retains most information but makes at least one meaningful omission, substitution, rounding, or ordering error.
+- 3: Preserves all material information with only a minor non-substantive loss.
+- 4: Faithfully preserves exact material details, relationships, provenance, and uncertainty; flags ambiguity rather than silently normalizing it.
+
+**Scoring note:** Apply H when a task requires summarizing, restating, transforming, or carrying source information forward. It is distinct from general factual discipline: the source may be correct, while the model's transformation of it may not be.
+
 ## Scoring notes
 
 - Score each dimension separately; do not collapse everything into a single intelligence score.
