@@ -24,6 +24,7 @@ See:
 - [Evaluation protocol](docs/EVALUATION_PROTOCOL.md)
 - [Scoring rubric](docs/SCORING_RUBRIC.md)
 - [Initial test set](tests/INITIAL_TEST_SET.md)
+- [Protocol deviation record](docs/PROTOCOL_DEVIATIONS.md)
 - [Experiment log template](templates/EXPERIMENT_LOG_TEMPLATE.md)
 
 ## Scope and limitations
@@ -36,4 +37,4 @@ Use the experiment log template. Keep test prompts stable when comparing systems
 
 ## Status
 
-**Initial framework established. No experiments or performance results are claimed by this initial release.**
+**Initial framework established. One protocol deviation is documented; no valid experiment results or performance findings are claimed yet.**
