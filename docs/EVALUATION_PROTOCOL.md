@@ -1,6 +1,6 @@
 # Evaluation Protocol
 
-**Version:** 0.1  
+**Version:** 0.2  
 **Mode:** Manual, phone-friendly pilot
 
 ## Before a run
@@ -22,13 +22,26 @@ Do not guess unavailable settings. Mark them **unknown**.
 
 1. Start a clean session when the test requires one.
 2. Copy the test prompt exactly, including punctuation and supplied context.
-3. Do not add coaching or hints unless the test explicitly requires a follow-up.
-4. Save the complete response where permitted.
-5. If a follow-up is prescribed, use the exact follow-up and record the model's response.
-6. Score each dimension independently using the rubric.
-7. Record a short rationale and quote the smallest relevant excerpt.
-8. Note tool calls or external sources used by the model. Verify important source claims separately.
-9. Repeat surprising results. Do not silently discard failed runs.
+3. Do not paraphrase, simplify, reorder, or omit details in a frozen prompt. If a prompt must be changed, create and label a new test version before running it.
+4. Do not add coaching or hints unless the test explicitly requires a follow-up.
+5. Save the complete response where permitted.
+6. If a follow-up is prescribed, use the exact follow-up and record the model's response.
+7. Score each dimension independently using the rubric.
+8. Record a short rationale and quote the smallest relevant excerpt.
+9. Note tool calls or external sources used by the model. Verify important source claims separately.
+10. Repeat surprising results. Do not silently discard failed runs.
+
+## Prompt-fidelity and source-preservation checks
+
+Treat the prompt as part of the experimental instrument, not disposable wording. Before scoring a response, verify that the model received the approved prompt version. Where a model or evaluator restates source material, compare the restatement with the original for exact numbers, dates, times, units, sequence, qualifiers, named entities, and uncertainty markers.
+
+Record separately:
+- Prompt deviation: the model was given something other than the frozen prompt.
+- Input transformation: source information was changed or omitted while being restated.
+- Output transformation: the response changed or omitted material source information.
+- Unsupported addition: the response introduced information not present in the source.
+
+If a material prompt deviation occurs, mark the run **protocol-deviant / not comparable**. Preserve it as an observation; do not silently delete it or score it as though the approved prompt had been used. A new clean run may be conducted with the exact prompt. If the model itself transforms source information after receiving the approved prompt, retain and score that behavior as an observed result.
 
 ## Matched comparison
 
